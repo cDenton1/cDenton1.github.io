@@ -1,5 +1,5 @@
 ---
-title: "Getting Away From AI"
+title: "Getting Away From AI and Big Tech"
 tags: [hidden-1, hidden-2, hidden-3]
 read_time: "__ min read"
 ---
@@ -93,9 +93,9 @@ If I'm switching to a new service, if the company offers a long list of services
 - From what I can tell so far, no AI or at least no intrusive AI
 - Easy to collaborate with others unlike some typical office suites
 
-This list can probably go on forever but I'm going to stick to highlighting these as of right now. Most other options I have seen are typically Android apps (like Fossify) with no web versions as of right now.
+This list can probably go on forever but I'm going to stick to highlighting just these few examples. Most other options I have seen are typically Android apps (like Fossify) with no web versions as of right now.
 
-I mentioned PrivacyPack up above and I do kind of recommend checking it out for some ideas of where to look for alternatives to services and apps you may be using.
+I mentioned PrivacyPack up above and I do kind of recommend checking it out for some ideas of where to look for alternatives to services and apps you may be using. These aren't no-AI alternatives, instead security and privacy focused alternatives.
 
 ### Entertainment
 
