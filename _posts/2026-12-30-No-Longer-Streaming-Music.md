@@ -1,0 +1,139 @@
+---
+title: "No Longer Streaming Music"
+tags: [hidden-1, hidden-2, hidden-3]
+read_time: "__ min read"
+---
+
+# No Longer Streaming Music
+
+I have mentioned my iPod Shuffle previously in my post [Bring Back Old Tech](https://cdenton1.github.io/2026/10/17/Bring-Back-Old-Tech.html), and I'm going to talk about it again.
+
+I have genuinely not enjoyed listening to music this much since I started streaming it. My music choices feel more meaningful, less like I'm just listening to listen, and like I have more of a connection with it.
+
+In this post I'm talking more about my iPod setup and also touching on my love for burning CDs. 
+
+I'm going over where I get the music, how I add it onto either my iPod or a blank CD, and what I have noticed so far over the last couple months.
+
+## About
+
+If you're curious to go more in-depth about what led me here in general and other things similar, check out my post [Bring Back Old Tech](https://cdenton1.github.io/2026/10/17/Bring-Back-Old-Tech.html). 
+
+I'm going to try and keep it short and sweet here just so I'm not repeating so much. 
+
+I have streamed music on my phone since probably pre-COVID.
+
+Throughout the entire time though I constantly ran into issues with the app bugging out, certain songs no longer being available, and just less of an enjoyment to whatever music was in my playlist.
+
+Yes, other apps may work better to fix the first point but the other two will never change and this is something so many people are talking about: with the rise of streaming and digital media, **we own even less** and there is almost an **oversaturation** at times.
+
+Back in about September or October I was reminded of the fact I still have my parents old iPod Shuffle and decided I would begin using it.
+
+Now for the side of burning CDs, I was actually raised on them to an extent. Growing up that was how I listened to lot of music in the after-school program I was in.
+
+This is constantly something I think about, it's what led me to keep saying I was going to burn CDs for some of my friends, and finally have done so now that the my old PC is up and running again (which will get its own post).
+
+So here I am heading into the new year achieving multiple things I have talked about for years.
+
+## Streaming Vs. Self-Hosted Streaming Vs. Non-Streaming
+
+I want to quickly list the pros and cons of each because I do understand why people prefer either side and these are points I've experienced but also constantly hear others mention.
+
+I have broken it down into three groups as well because self-hosted streaming also offers somewhat a combined experience of the other two, and it deserves to be mentioned. 
+
+### Streaming
+
+Examples: Spotify, Amazon Music, YouTube Music, Apple Music (not iTunes), and SoundCloud
+
+| Pros | Cons |
+| ---- | ---- |
+| Easy to discover new music and artists | Oversaturation in music available at one time |
+| Easy to share music with friends | Typically requires a subscription for a more "user-friendly" experience* |
+| Convenient to use and access | You don't own any of the music you listen to |
+| Can listen to just about anything | Music can be altered or removed at any point for any reason |
+| Can be accessed just about anywhere on almost any system | Higher chance to listen to AI-generated music |
+
+*some offer a free version but you get the absolute bare minimum of features which makes it almost always unbearable to use
+
+### Self-Hosted Streaming
+
+Examples: Jellyfin, Navidrome, and Plex Amp
+
+| Pros | Cons |
+| ---- | ---- |
+| Perks of streaming but you own and control the music | Requires you to setup and manage it* |
+| Typically no subscription costs depending on the setup | Inconvenient initial stage |
+| Almost full-control over everything and often open-source software | |
+
+*not a con for everyone, for me personally no issue but non-tech people might not like this
+
+### Non-Streaming
+
+Examples: Physical media and dedicated music players
+
+| Pros | Cons |
+| ---- | ---- |
+| You own the music | Not very convenient to setup and manage |
+| One time cost and no subscriptions* | Requires having the device or system on-hand to use, no apps or sites |
+| Built to last and often easily repairable | Typically older and proprietary systems, formats, and externals |
+| Massive modding capabilities and communities | |
+
+*modifications may require further costs but still can be cheaper in the long run
+
+## Where to Get Music
+
+Quick note, I'm not condoning piracy, only sharing tools out there for educational purposes. Use them at your own discretion. I do not redistribute any of the media I own, only copy it over to other devices for my own further use.
+
+Now to acquire music for any of this, here are a few ways I've done this or what can be done depending on the song or artist:
+
+1. Ripping CDs you already own
+2. Downloading from somewhere online (legally of course)
+3. Buying digital downloads from artists on sites like [Subvert](https://www.subvert.fm/) or their own sites if they offer it
+4. And not very common but simply just getting song files from your friends if they make music themselves
+
+To rip your own CDs you can use a software like _______ ...
+
+For downloading music online, depending on your source it will vary in what you might need. I found the the command-line tool [yt-dlp](https://github.com/yt-dlp/yt-dlp) to be the most versatile and works great. The GitHub repo has a ton more details on it, including where it can be used.
+
+I only recently started looking into buying digital copies of songs. Subvert has introduced me to a lot of new artists, has outlined policies regarding AI usage, and isn't ran or funded by some mega-corporation, but a downside will be that it won't have majority of the artists you are probably looking for.
+
+iTunes doesn't seem like a bad option in this case but I don't have much experience with it and am unsure how much Apple actually pays to the artists.
+
+Lastly, this one is very niche but I have had some friends over the years who have experimented with creating music and even released some to streaming. These same friends also sent the files directly to me throughout their creation process to share it.
+
+Those songs were still saved in my phone so I took the opportunity to convert and add them to my music library.
+
+And no matter where I get the files I label them all consistently for easier storage and finding in the future: `[artist name] - [song title]`
+
+Another note as well, depending where you acquire the music the files might need further editing. Something like audacity is great for trimming down any extra things at the beginning or end if needed.
+
+## What I'm Doing
+
+I no longer stream music on my phone as of early December, the app is still there while I work on transferring music from my playlists over to somewhere else but I listen to music solely on my iPod or CD player now.
+
+I sit down with my laptop and take some time every once in a while to get more songs, go through the playlist on my iPod, and planing out more mixes to burn on another CD. 
+
+I make it fun by jamming out to random finds on YouTube, Subvert, or recommendations from friends while doing it all. It becomes an activity in itself.
+
+### iPod Shuffle
+
+The iTunes app is downloadable on Windows so I just plug in my iPod and wait for iTunes to boot up once detected (this is a setting I enabled).
+
+Once I have decided whatever music I want to add and I have the files, I drag them into my playlist on the app, adjust the file name so the artist is in it's own column, and bam I'm done.
+
+I do this every once in a while with at least roughly 10 songs, so it's not as quick but I like to do it and it gives me the chance to see if there is anything I might no longer want on it as well.
+
+And I'll admit I also do it in class sometimes while listening to a lecture because it's often those moments where I remember something like that.
+
+### Buying and Burning CD's
+
+### Self-Hosted Streaming
+
+Going back to when I mentioned music library earlier, all the music I have acquired while doing all this these last couple months has been stored onto a USB stick and my PC for further keeping. 
+
+Even if I eventually remove it from my iPod, I still want to have it otherwise I have the same habits as my streaming but without those pros.
+
+## What I've Learnt
+
+## Why I'm Doing It
+
+## Conclusion
