@@ -88,15 +88,19 @@ Now to acquire music for any of this, here are a few ways I've done this or what
 3. Buying digital downloads from artists on sites like [Subvert](https://www.subvert.fm/) or their own sites if they offer it
 4. And not very common but simply just getting song files from your friends if they make music themselves
 
-However you decide to acquire the music, you can then store digital copies onto a PC, USB, external hard-drive, or pretty much anything so you can listen to your music beyond just a CD player and more easily access it instead of needing to constantly rip it. I will touch on another idea with this later too.
+However you decide to acquire the music, you can then store the digital copies onto a PC, USB, external hard-drive, or pretty much anything so you can listen to your music beyond whatever method you used and more easily access. I will touch on another idea with this later too.
 
 ### Option 1
 
 There are tons of places that sell CDs. For me personally I enjoy looking at thrift stores and second-hand stores. Not always a ton of great finds and typically a lot older, but it can introduce you to stuff you may have never heard.
 
-I believe Walmart also still sells CDs in like the massive bins, or you could checkout a store like Sunrise Records if you have something like that.
+I believe Walmart may also still sells CDs in like the massive discount bins, or you could checkout a store like Sunrise Records if you have something like that.
 
-To rip then your own CDs you can use a software like _______ ...
+Another option is to buy from artists on their sites, a lot of current artists sell their albums as physical media, often including Vinyl, CDs, and sometimes even cassette tapes.
+
+To rip the CDs once acquired you can use a command-line tool like [cdparanoia](https://www.xiph.org/paranoia/), old but reliable from what I've found so far. 
+
+There are other options too like [abcde](https://abcde.einval.com/wiki/) which is just a front-end for cdparanoia, [Whipper](https://github.com/whipper-team/whipper), or [Asunder](http://littlesvr.ca/asunder/). I haven't touched these much but came across them when looking for options.
 
 ### Option 2
 
@@ -104,7 +108,7 @@ For downloading music online, depending on your source it will vary in what you 
 
 I found the the command-line tool [yt-dlp](https://github.com/yt-dlp/yt-dlp) to be the most versatile and works great. 
 
-The GitHub repo will have more details, and an example of it looks like this `yt-dlp -x --audio-format mp3 "<playlist link>"`. 
+The GitHub repo will have more details, and an example of it looks like this `yt-dlp -x --audio-format <mp3 or wav> "<playlist or song link>"`. 
 
 ### Option 3
 
@@ -132,11 +136,11 @@ I no longer stream music on my phone as of early December, the app is still ther
 
 I sit down with my laptop and take some time every once in a while to get more songs, tweak the playlist on my iPod, and plan out more mixes to burn on another CD. 
 
-I make it fun by jamming out to random finds on YouTube, Subvert, or recommendations from friends while doing it all. It becomes an activity in itself.
+I constantly hear about how people think that it's tedious or inconvenient but I make it an activity for myself and have fun with it.
 
 ### iPod Shuffle
 
-The iTunes app is downloadable on Windows so I just plug in my iPod and launch the iTunes app. 
+The iTunes app is downloadable on Windows so I just plug in my iPod and launch it. 
 
 If it's your first time, iTunes might be able to recognize the device and then download the required dependencies, otherwise I think it offers some help within the app to do so.
 
@@ -144,11 +148,30 @@ Once I have decided whatever music I want to add and I have the files, I drag th
 
 I do this every once in a while with at least roughly 10 songs, so it's not as quick but I like to do it and it gives me the chance to see if there is anything I might no longer want on it as well.
 
-And I'll admit I also do it in class sometimes while listening to a lecture because it's often those moments where I remember something like that.
+This little device has about 2GB of space which can hold a surprising amount of music and I have never felt like it wasn't enough. 
+
+The battery also lasts me weeks at a time as I only ever really listen to music on the bus if I'm not reading, or while working on homework if I don't have access to my CD player.
 
 ### Buying and Burning CD's
 
-I bought a stack of blank CDs so I can burn whatever music I want onto them but I also do buy CDs of artists when possible and if available. 
+I bought a stack of blank CDs so I can burn whatever music I want onto them but I also do buy CDs when possible. 
+
+Typically I burn mixes, gives me some variety but also something I can share with friends which I think is cool. Think of it like a Spotify playlist you made for a friend but music won't just disappear, took more effort to make, and is a physical thing they can keep.
+
+My PC has a built in disc reader but if you are using an older system buying an external disc reader will also work just fine.
+
+I use the application [Brasero](https://en.wikipedia.org/wiki/Brasero_(software)). I had to download it via the command `sudo apt install brasero`, but it does launch with a user interface.
+
+Once open, I select an audio project and I can drag my song files into it directly. Then the order can be rearranged and details can be entered for the song name and artist which some CD players may be able to read and display.
+
+I do not always follow the estimated time and blank CD space listed at the bottom as it seems to be inconsistent for me and I have yet to run into any issues with going over.
+
+I figured out quickly that a couple default settings will cause issues when burning and some dependencies initially do not have the required permissions. This [thread](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=614784) was very helpful with troubleshooting and fixing those.
+
+During this I also learnt the difference between types of CDs, specifically CD-R and CD-RW, which was pretty cool.
+
+|CD-R|CD-RW|
+| -- | --- |
 
 ### Self-Hosted Streaming
 
@@ -157,8 +180,6 @@ Going back to when I mentioned a music library earlier, all the music I have acq
 Even if I eventually remove it from my iPod, I still want to have it somewhere, otherwise I have the same habits as my streaming but without those pros.
 
 This also then leads into the possibility of self-hosted streaming. Setting up something like Navidrome on old hardware and configuring it so you can access it from your phone gives you the pros of streaming and physical media without a handful of the cons.
-
-
 
 ## What I've Learnt
 
