@@ -28,7 +28,7 @@ Back in about September or October I was reminded of the fact I still have my pa
 
 Now for the side of burning CDs, I was actually raised on them to an extent. Growing up that was how I listened to lot of music until I was in high school even.
 
-This is constantly something I think about, it's what led me to keep saying I was going to burn CDs for some of my friends, and finally have done so now that the my old PC is up and running again (which will get its own post).
+This is constantly something I think about, it's what led me to keep saying I was going to burn CDs for some of my friends, and finally have done so now that my old PC is up and running again (which will get its own post).
 
 It has taught me a lot, both from a technical side but also a more personal and habitual side.
 
@@ -88,7 +88,7 @@ Now to acquire music for any of this, here are a few ways I've done this or what
 3. Buying digital downloads from artists on sites like [Subvert](https://www.subvert.fm/) or their own sites if they offer it
 4. And not very common but simply just getting song files from your friends if they make music themselves
 
-However you decide to acquire the music, you can then store the digital copies onto a PC, USB, external hard-drive, or pretty much anything so you can listen to your music beyond whatever method you used and more easily access. I will touch on another idea with this later too.
+However you decide to acquire the music, you can then store the digital copies onto a PC, USB, external hard-drive, or pretty much anything so you can listen to your music beyond one method and access it easier. I will touch on another idea with this later too.
 
 ### Option 1
 
