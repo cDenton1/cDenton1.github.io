@@ -79,7 +79,7 @@ Examples: Physical media and dedicated music players
 
 ## Where to Get Music
 
-Quick note, I'm not condoning piracy, only sharing tools out there for educational purposes. Use them at your own discretion. I do not redistribute any of the media I own, only copy it over to other devices for my own further use.
+Quick note, I'm not condoning piracy, only sharing tools out there for educational purposes. Use them at your own discretion.
 
 Now to acquire music for any of this, here are a few ways I've done this or what can be done depending on the song or artist:
 
